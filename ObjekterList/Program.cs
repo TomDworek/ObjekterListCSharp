@@ -1,0 +1,3 @@
+﻿using ObjekterList;
+
+Person.AddPeople();
